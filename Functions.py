@@ -19,5 +19,4 @@ def sum(a,b):
     tot = a+b 
     return tot
 
-n= sum(5,6)
-print(n)
+
